@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>snip.it | Link Shortener & QR Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>snip.it</h1>
+    <p>Shorten links. Generate QR. Share instantly.</p>
+  </header>
+
+  <main class="container">
+    <input
+      type="url"
+      id="longUrl"
+      placeholder="Paste your long URL here..."
+      required
+    />
+
+    <button onclick="generateLink()">Generate</button>
+
+    <div id="output" class="hidden">
+      <p><strong>Short URL:</strong></p>
+      <a id="shortUrl" target="_blank"></a>
+
+      <div class="qr-box">
+        <img id="qrImage" />
+        <a id="downloadQR" download="snip.it-qr.png">Download QR</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 snip.it • Built for Vercel</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
